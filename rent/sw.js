@@ -1,6 +1,6 @@
 // Keeps the rent app's shell available so it opens instantly and can be installed.
 // The rent records themselves always load live from Google.
-const CACHE = 'ttf-rent-v1';
+const CACHE = 'ttf-rent-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
