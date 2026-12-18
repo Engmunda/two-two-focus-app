@@ -1,5 +1,5 @@
 // Keeps the app shell available so the app opens instantly and can be installed.
-const CACHE = 'twotwofocus-v1';
+const CACHE = 'twotwofocus-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
